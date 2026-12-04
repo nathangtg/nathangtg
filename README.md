@@ -45,6 +45,7 @@ AI-powered RegTech project focused on legal and regulatory workflows.
 
 | Publication | Venue | Date |
 | :--- | :--- | :--- |
+| [Use ONLY What You Need: Predictable Inference Through Format-Aware Quantization](https://doi.org/10.21203/rs.3.rs-11924235/v1?utm_source=chatgpt.com) | Research Square | Dec 2026 |
 | [The Machine Proposes, The Proof Disposes: Neuro-Symbolic Synthesis of Formally Verified Markov Usage Models](https://doi.org/10.21203/rs.3.rs-10481051/v1) | Research Square | Jul 2026 |
 | [Zonal Graph Quantization: Optimizing Memory-Performance Trade-off in Vector Search](https://doi.org/10.36227/techrxiv.176704895.53855035/v1) | TechRxiv | Dec 2025 |
 | [The Agent Hub Architecture: A Framework for Resilient Multi-Agent AI Orchestration](https://doi.org/10.5281/zenodo.17131426) | Zenodo | Sep 2025 |
