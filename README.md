@@ -28,7 +28,7 @@ Mainly Python, with some Go and Java.
 | :--- | :--- |
 | [**Jangular-CLI**](https://github.com/nathangtg/jangular-cli) | Spring Boot + Angular automation CLI with **400K+ npm downloads**. Commercially acquired and moved to inner-source development. |
 | [**AgentHub**](https://github.com/nathangtg/agent-hub) | Resilient multi-agent orchestration integrating 9 agents and 100+ tools. |
-| [**Legal Guard RegTech**](https://github.com/nathangtg/legal-guard-regtech) | AI-powered legal document analysis, classification, and compliance workflows. |
+| [**Legal Guard**](https://github.com/nathangtg/legal-guard-regtech) | AI-powered legal document analysis, classification, and compliance workflows. |
  
 ## Researches
  
